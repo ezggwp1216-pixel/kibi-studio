@@ -1,30 +1,44 @@
 {
   "schemaVersion": 1,
-  "release": "studio-full-2026-11-28-app4-r1",
+  "release": "studio-full-2026-12-25-boards-r1",
   "archive": "kibi-studio-local.zip",
-  "sha256": "91a79b64e32374cafceb7cb5f57bc3af33681ded0bbef807ea28c56a37bc703e",
-  "bytes": 21420378,
-  "expandedBytes": 76039710,
-  "fileCount": 2660,
+  "sha256": "58669c37958889f650aba007279e23de4904830f560c8ecc4927c24cbe718203",
+  "bytes": 21457809,
+  "expandedBytes": 76141980,
+  "fileCount": 2668,
   "root": "kibi-studio",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "platform": "darwin",
   "fullStudio": true,
-  "manifestSha256": "2011310b679b90d7c00535c6b7b376309b30720208ac6ea8db6f7b248f50c4a6",
-  "sourceCommit": "5c82a27e8ca72658ace8d0cd3e7aff2494072ad3",
+  "manifestSha256": "7b76f35a6016248495124f87d9004a94950edca0832ab14764f35c928296bf10",
+  "sourceCommit": "6878da704a71e8c2d9a538d39401e01dfa97464e",
   "bootstrapShellSha256": "559f5092fddfa215c4525b7c12ebffa4fe6321be4ff7b22ef23ffb3557ea027c",
   "bootstrapNodeSha256": "adfc7eb70bdea022b70b95c8e733e29e51e6dc423e4c0fe3069bf8eb834615f7",
   "bootstrapSha256": "e58a2be4863478ba4c7f484df679681d81bbd793309d8161051f8c7f2b675d3d",
   "runtimeLockSha256": "4c0b17d6b96653916c50b564936166a8d634260da8c404410952ccce57b7c634",
-  "baseRelease": "studio-full-2026-11-18-r2",
-  "basePublicationCommit": "b3776f5d46d82fa22f7d0e71c540cdee14f29fd8",
-  "baseArchiveSha256": "f05e82320861454161dab6441836d7767490529fef6ae8799530c8200941723c",
-  "baseManifestSha256": "46a1a37064b1fcc441884080fa208507b337297e81dbe676e2a9ba0230ebfe0f",
+  "baseRelease": "studio-full-2026-11-28-app4-r1",
+  "basePublicationCommit": "6878da704a71e8c2d9a538d39401e01dfa97464e",
+  "baseArchiveSha256": "91a79b64e32374cafceb7cb5f57bc3af33681ded0bbef807ea28c56a37bc703e",
+  "baseManifestSha256": "2011310b679b90d7c00535c6b7b376309b30720208ac6ea8db6f7b248f50c4a6",
   "published": true,
   "candidate": false,
   "requiresNewGitCommit": true,
   "appMaximumSize": 4194304,
   "compatibleLegacyAppMaximumSize": 2097152,
-  "migrationScript": "scripts/upgrade-app4.mjs",
-  "migrationScriptSha256": "0d7a46123e8f848990a866ad2d76e4166e9c5b2beeff8e3a63ccfedb2c1275d1"
+  "boards": {
+    "kibi-ds02-s3-16m": {
+      "profile": "resources/board.json",
+      "build": [
+        "local",
+        "remote"
+      ]
+    },
+    "kibi-v32-s3-16m": {
+      "profile": "resources/board-v32.json",
+      "build": [
+        "local"
+      ],
+      "audio": false
+    }
+  }
 }

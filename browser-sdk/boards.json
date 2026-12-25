@@ -1,0 +1,125 @@
+{
+  "kibi-ds02-s3-16m": {
+    "id": "kibi-ds02-s3-16m",
+    "marking": "OSTB_XIAOZHI_V1.2",
+    "chip": "ESP32-S3",
+    "flashMiB": 16,
+    "opiPsramMiB": 8,
+    "gpio": {
+      "plus": 40,
+      "minus": 39,
+      "voice": null,
+      "touchIrq": 1,
+      "amplifier": 4,
+      "statusLed": null,
+      "bootHighOutput": null,
+      "bootLowOutput": null,
+      "lowBatterySignal": null,
+      "sclk": 9,
+      "mosi": 10,
+      "dc": 8,
+      "cs": 14,
+      "reset": 18,
+      "backlight": 13,
+      "sda": 12,
+      "scl": 11,
+      "micMclk": 5,
+      "micBclk": 15,
+      "micWs": 16,
+      "speakerDout": 6,
+      "micDin": 7,
+      "battery": 17,
+      "charging": 47
+    },
+    "display": {
+      "driver": "JD9853",
+      "width": 240,
+      "height": 296,
+      "spiHz": 40000000,
+      "miso": null,
+      "backlightHz": 20000
+    },
+    "touch": {
+      "driver": "CST810",
+      "address": "0x15"
+    },
+    "accelerometer": {
+      "address": "0x19",
+      "whoAmI": "0x33"
+    },
+    "sdk": {
+      "variants": [
+        "basic",
+        "speaker"
+      ],
+      "audio": true,
+      "xiaozhi": true,
+      "automaticLightSleep": true,
+      "batteryRawRange": [
+        1985,
+        2482
+      ]
+    }
+  },
+  "kibi-v32-s3-16m": {
+    "id": "kibi-v32-s3-16m",
+    "marking": "OSTB_XIAOZHI_V3.2",
+    "chip": "ESP32-S3",
+    "flashMiB": 16,
+    "opiPsramMiB": 8,
+    "gpio": {
+      "plus": 0,
+      "minus": 39,
+      "voice": 1,
+      "touchIrq": 2,
+      "amplifier": 38,
+      "statusLed": 40,
+      "bootHighOutput": 45,
+      "bootLowOutput": 4,
+      "lowBatterySignal": 3,
+      "sclk": 9,
+      "mosi": 10,
+      "dc": 8,
+      "cs": 14,
+      "reset": 18,
+      "backlight": 13,
+      "sda": 12,
+      "scl": 11,
+      "micMclk": 5,
+      "micBclk": 15,
+      "micWs": 16,
+      "speakerDout": 6,
+      "micDin": 7,
+      "battery": 17,
+      "charging": 47
+    },
+    "display": {
+      "driver": "NV3023",
+      "width": 240,
+      "height": 296,
+      "spiHz": 40000000,
+      "miso": null,
+      "backlightHz": 25000
+    },
+    "touch": {
+      "driver": "CST816S",
+      "address": "0x15"
+    },
+    "accelerometer": {
+      "address": "0x19",
+      "whoAmI": "0x11"
+    },
+    "sdk": {
+      "variants": [
+        "basic"
+      ],
+      "audio": false,
+      "xiaozhi": false,
+      "automaticLightSleep": false,
+      "batteryRawRange": [
+        1890,
+        2220
+      ]
+    }
+  }
+}

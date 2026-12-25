@@ -3,11 +3,11 @@
   "root": "kibi-studio",
   "archive": {
     "name": "kibi-studio-local.zip",
-    "size": 21420378,
-    "sha256": "91a79b64e32374cafceb7cb5f57bc3af33681ded0bbef807ea28c56a37bc703e"
+    "size": 21457809,
+    "sha256": "58669c37958889f650aba007279e23de4904830f560c8ecc4927c24cbe718203"
   },
-  "fileCount": 2660,
-  "totalBytes": 76039710,
+  "fileCount": 2668,
+  "totalBytes": 76141980,
   "publicSdkExceptions": [
     "resources/native-sdk/bin/bootloader_dio_40m.elf"
   ],
@@ -19,23 +19,23 @@
     },
     {
       "path": "kibi-studio/AGENTS.md",
-      "size": 2639,
-      "sha256": "cc71f640100ec3b0459ddc5bb5a32dfcc5d246cfac85460c142e41c4b9826e8b"
+      "size": 3269,
+      "sha256": "7baa5b2fe1a851866086ca338dce01e9e51df8edfb3a4148c1eb8b2a3e1e0c71"
     },
     {
       "path": "kibi-studio/README.md",
-      "size": 4269,
-      "sha256": "60e3b363d92901df30adcda249b3b498429559a990273af859b3f9ad81e5fe24"
+      "size": 4744,
+      "sha256": "7209a0c5dcc63a4e20a53fe21c8cf6f39deaa0186286f6a0b563bb8f1c5b2a23"
     },
     {
       "path": "kibi-studio/START_HERE.md",
-      "size": 6762,
-      "sha256": "8ac7b848752bc16d65a0b0d6954d66feb5baa2380abedf0a20b53553e8275411"
+      "size": 7163,
+      "sha256": "a90b52facd720f47ce0e8727e05706473c346924d9b42dda9f3ac158ad116c9a"
     },
     {
       "path": "kibi-studio/bootstrap-prompt.txt",
-      "size": 1389,
-      "sha256": "584e4d496a5e22be89ca59f7873e5fd9b8a86521f85651af826a7632d6552076"
+      "size": 1614,
+      "sha256": "6a9568279f0e8aa704a2471930eea843499ecc656f4418c3414f2a933edc6e49"
     },
     {
       "path": "kibi-studio/distribution.json",
@@ -48,29 +48,34 @@
       "sha256": "a9275942ea478aaa13d62b7653694cabfe9493804c765f272b83a9fb35c64f44"
     },
     {
+      "path": "kibi-studio/docs/BOARDS.md",
+      "size": 6653,
+      "sha256": "7857bfdb4944c2b272f206c6e5273f25e35708f62055b1bfcffa5225ddb867b0"
+    },
+    {
       "path": "kibi-studio/docs/CHAT_PHOTOS.md",
       "size": 6242,
       "sha256": "4f6ea026d90f9d08191cda0311e98df27d4bd08fc40467a224e49a0d1b5b6159"
     },
     {
       "path": "kibi-studio/docs/HARDWARE.md",
-      "size": 38234,
-      "sha256": "540a0d111daafc848721ae945cd9cf8ae60cb8e6e40fcc0e4707d31ea3daac20"
+      "size": 42036,
+      "sha256": "38af575378e86803f22aa2078177057e9dd22b1b7e064d177b9a3486fe192ad4"
     },
     {
       "path": "kibi-studio/docs/LOCAL_STUDIO.md",
-      "size": 38238,
-      "sha256": "e10c5adcfd2fbff4cc2d5158f98aa7a29696f61f6e703d438e28c3b202bc7b0a"
+      "size": 39108,
+      "sha256": "b01e3cd8dedde23e307375e2a9b6459e51cf9e25f5dbdc1b0cf87a8cac209774"
     },
     {
       "path": "kibi-studio/docs/SDK.md",
-      "size": 29648,
-      "sha256": "a22ef3a06e9f19f2c25347498ee07b4cafca64989ab58b8acb7f3d43bed47090"
+      "size": 30496,
+      "sha256": "73d5519058aaeac6bbc336970a0c1d00b7bb05a27b3bed4ec99bbe181824656c"
     },
     {
       "path": "kibi-studio/docs/SDK_UPDATE.md",
-      "size": 8918,
-      "sha256": "2d9d7a55622521a2469a692f2ea8b4114be15bfe36ead140607ec82357bbc560"
+      "size": 9766,
+      "sha256": "c8ac01a8ec82eed9b73b899bab5ec94c6b4ae9443213bfd8658498af1258f26f"
     },
     {
       "path": "kibi-studio/docs/SERVER_MODULES.md",
@@ -104,8 +109,8 @@
     },
     {
       "path": "kibi-studio/docs/development-contract.md",
-      "size": 9718,
-      "sha256": "190b0ed074400824f82dbb2b431f860f1ef5fb60b05bef2b9979e0b53662873f"
+      "size": 10549,
+      "sha256": "64b92a3e921dbdd4070fe468943fc6047e2692ab3fe0bcb7c73827e49cdada5f"
     },
     {
       "path": "kibi-studio/docs/implementation-plan.md",
@@ -114,13 +119,13 @@
     },
     {
       "path": "kibi-studio/docs/integration-spec.md",
-      "size": 10406,
-      "sha256": "251b559d09cad91faa20662da06b8134f49713a2ef8b34025c2f1071200c7cc3"
+      "size": 11257,
+      "sha256": "38ca5dd8852b57f5b8c0b6bf43dd1bcfc49772320e7af77debfab4bad3e27fd2"
     },
     {
       "path": "kibi-studio/docs/progress.md",
-      "size": 12935,
-      "sha256": "48b2f7e0fccef1614d235b72676ea6909d6d64d061cdcd2989fe1768b0e1463d"
+      "size": 13369,
+      "sha256": "55dc4008f872a2a27f1cbc5c517d41bee6e0895d8f102cc1daa0f94f3d0e5c47"
     },
     {
       "path": "kibi-studio/docs/reports/2026-11-05-bootstrap-review.md",
@@ -230,27 +235,27 @@
     {
       "path": "kibi-studio/package.json",
       "size": 233,
-      "sha256": "d24ea8e2c731e5dc477163f4ae95dc5fc4d8bcf6b39c2c2ea58115136d0b7bfa"
+      "sha256": "a43dbc30056a7dfaf589a0fa610fcace53945705a26dc5f757fe04a5ff9bdc13"
     },
     {
       "path": "kibi-studio/projects/kibi-base/AGENTS.md",
-      "size": 2886,
-      "sha256": "aee5761203629ced617e3fe424ff4a8d7b86a1f23e768bd80de4970d7f581f7a"
+      "size": 3511,
+      "sha256": "77a0bdfdeb2e1478542edc485ced9dd753245e09f9f6c4a4013aa899235af368"
     },
     {
       "path": "kibi-studio/projects/kibi-base/board.json",
-      "size": 6869,
-      "sha256": "d5e3e14a40edd9dc2d33b998c0564bd4ef8c318e518501eb178ca6885884a8c0"
+      "size": 7828,
+      "sha256": "15736e7b663c5448ecc1c3ab33389f9df6462ac8b6d39ca01dee45349b8318aa"
     },
     {
       "path": "kibi-studio/projects/kibi-base/firmware/Feature.h",
-      "size": 9770,
-      "sha256": "eeeed35b257d7ec6ebc06bd96622a87d2fb3b76fee993753443e2acb06a5f31a"
+      "size": 10435,
+      "sha256": "61bc8472eec925f5bb18ced52a1bd142ddaeb8ac0983cc7f4aff5381ad53fd18"
     },
     {
       "path": "kibi-studio/projects/kibi-base/firmware/README.md",
-      "size": 5327,
-      "sha256": "f7720b479b55a82c86b29a5989732392b9a906615186f0c479618962c91d1823"
+      "size": 6045,
+      "sha256": "97655a62f70d32c04c6760465c3a07f3bdec0926fee6527e17b531342548485f"
     },
     {
       "path": "kibi-studio/projects/kibi-base/firmware/ai.h",
@@ -298,6 +303,11 @@
       "sha256": "8dcfa10140af7457a8b0b788b2be162ee4f1e77f1d97b957e622d2f5976f7165"
     },
     {
+      "path": "kibi-studio/projects/kibi-base/firmware/battery_scale.h",
+      "size": 677,
+      "sha256": "6de604e9dd8130c3be550c206601dd5393b459f4f9433571657fadaa35413d73"
+    },
+    {
       "path": "kibi-studio/projects/kibi-base/firmware/calories.h",
       "size": 5423,
       "sha256": "606f5ac3226f6c03faf5a962bd84c3661c904653b516c219c79365a93d1a8658"
@@ -324,8 +334,8 @@
     },
     {
       "path": "kibi-studio/projects/kibi-base/firmware/config.h",
-      "size": 1667,
-      "sha256": "f38ea5e641ee3bc459690fa4fe9545ebf3e8a6d35faf6cf62bb6da99c6f47895"
+      "size": 2128,
+      "sha256": "39ac1c1e2ac50253b9113d89734dde9a527c8ee3b22d6321a1391f579db06acf"
     },
     {
       "path": "kibi-studio/projects/kibi-base/firmware/daily_weather.h",
@@ -354,8 +364,13 @@
     },
     {
       "path": "kibi-studio/projects/kibi-base/firmware/display_touch.h",
-      "size": 25632,
-      "sha256": "02d824e03d4ff8faf2e742b53d7abf45c995ee5d8bf9bba710c12d4728acd67a"
+      "size": 25722,
+      "sha256": "591fe66ac8bc92b065402a58b4da7a29ec347bf72e77154c12c5e596a8df2985"
+    },
+    {
+      "path": "kibi-studio/projects/kibi-base/firmware/display_touch_v32.h",
+      "size": 21579,
+      "sha256": "236500179f4f37ffadbbbf8250be36f540f4cb7a0a85083e3c57d03437e635f7"
     },
     {
       "path": "kibi-studio/projects/kibi-base/firmware/embedded_assets.h",
@@ -431,6 +446,11 @@
       "path": "kibi-studio/projects/kibi-base/firmware/notifications.h",
       "size": 6871,
       "sha256": "e04d4a0f27c8dfaa3ba3f2ab28a89667964509f162702a2b17b044940892dcc2"
+    },
+    {
+      "path": "kibi-studio/projects/kibi-base/firmware/ostb_3st.h",
+      "size": 5074,
+      "sha256": "725718cf46a2eb64bc661ce2bb3609182d8d6a233b63f345eed2b7ffdfe209db"
     },
     {
       "path": "kibi-studio/projects/kibi-base/firmware/power.h",
@@ -514,8 +534,8 @@
     },
     {
       "path": "kibi-studio/projects/kibi-base/firmware/state_info.h",
-      "size": 8992,
-      "sha256": "30f0a5b3577071361ae2fc065ea7009b99a9b9ca988c610d02dab534920a23b0"
+      "size": 9164,
+      "sha256": "84bd84150de199ae8915065150b9d30029b2fc1aac9892344f778bb813dad828"
     },
     {
       "path": "kibi-studio/projects/kibi-base/firmware/tls_diagnostics.h",
@@ -569,8 +589,8 @@
     },
     {
       "path": "kibi-studio/prompts/agent-system.md",
-      "size": 12666,
-      "sha256": "313b09aa7f5697515d0bc6dc8adbcd99528321bceb387c01fad425188518d2c3"
+      "size": 12949,
+      "sha256": "2c84da4602168067fb7eb7f7ae96d7fca18944598e867eb45fd9f0bbdb95c9e7"
     },
     {
       "path": "kibi-studio/prompts/bootstrap-ru.md",
@@ -578,14 +598,19 @@
       "sha256": "eb58a2974cae71307d55f5f444e424af2310e063166ed19168d9b2e1e6cf9f29"
     },
     {
+      "path": "kibi-studio/resources/board-v32.json",
+      "size": 4715,
+      "sha256": "1e5680d45780f7cd57d700af31029affc38ad1cb6e67023a48f523c60cd4de68"
+    },
+    {
       "path": "kibi-studio/resources/board.json",
-      "size": 6869,
-      "sha256": "d5e3e14a40edd9dc2d33b998c0564bd4ef8c318e518501eb178ca6885884a8c0"
+      "size": 7828,
+      "sha256": "15736e7b663c5448ecc1c3ab33389f9df6462ac8b6d39ca01dee45349b8318aa"
     },
     {
       "path": "kibi-studio/resources/device-contract.json",
-      "size": 37338,
-      "sha256": "fef57b0585b1c68af58b23617ab999ecf6c22d833debd72e5094d19d3372acc3"
+      "size": 40639,
+      "sha256": "248ae25bd705a52bdfbf28a291c195e32c29dcdcf7c73d43b856510c85a63fd0"
     },
     {
       "path": "kibi-studio/resources/libraries/AnimatedGIF/LICENSE",
@@ -12614,8 +12639,8 @@
     },
     {
       "path": "kibi-studio/resources/platform-release.json",
-      "size": 604,
-      "sha256": "2ce47bb4481d3ada248a35f06db1b7efe96f2d1b4350f28a09060b4ebf1922ea"
+      "size": 676,
+      "sha256": "fd8a268d62e63f1527eafecc9e3030150387a88ba057741aa78b4670ad4123af"
     },
     {
       "path": "kibi-studio/resources/seed-provenance.json",
@@ -12684,8 +12709,8 @@
     },
     {
       "path": "kibi-studio/src/build-service.mjs",
-      "size": 10859,
-      "sha256": "82f94db481844d76962a77601104d0ac9e02412387bd2470509c90e4462aa4a7"
+      "size": 11442,
+      "sha256": "b2f1ade44a9ebbd6f94aaf0a243e2170447197abaac61168c872c84524c1ad4d"
     },
     {
       "path": "kibi-studio/src/codex-bridge.mjs",
@@ -12724,8 +12749,8 @@
     },
     {
       "path": "kibi-studio/src/device-variants.mjs",
-      "size": 1097,
-      "sha256": "58585758bf52d2c741eb27a6cd6cb42c7da398f9ae0d93a486b176b16f2f48a1"
+      "size": 1634,
+      "sha256": "91940f048234721904b84cc568a8e6503b8edec72030d65303686a33b7b31c93"
     },
     {
       "path": "kibi-studio/src/leroyd-c309-recipe.json",
@@ -12754,8 +12779,8 @@
     },
     {
       "path": "kibi-studio/src/platform-guides/HARDWARE.md",
-      "size": 38234,
-      "sha256": "540a0d111daafc848721ae945cd9cf8ae60cb8e6e40fcc0e4707d31ea3daac20"
+      "size": 42036,
+      "sha256": "38af575378e86803f22aa2078177057e9dd22b1b7e064d177b9a3486fe192ad4"
     },
     {
       "path": "kibi-studio/src/platform-guides/SERVICES.md",
@@ -12789,8 +12814,8 @@
     },
     {
       "path": "kibi-studio/src/project-store.mjs",
-      "size": 25277,
-      "sha256": "78f9315c754f704b605a504d83d41468fc0f85c3f8479a5d8716e9592b8432cb"
+      "size": 27782,
+      "sha256": "7dceb800996121a28ff0abaf21353a0b5975db547d96598bff0ba95271c666b8"
     },
     {
       "path": "kibi-studio/src/public-resources.mjs",
@@ -12799,8 +12824,8 @@
     },
     {
       "path": "kibi-studio/src/remote-build-service.mjs",
-      "size": 9183,
-      "sha256": "7ec1fa30b5974252974cb2b46f3922e12e3156d89a1d3c79e5eb6577c7a8b52c"
+      "size": 9587,
+      "sha256": "0d24171912f12993e502fc9199d27a08c1520e210860a14cfd1190e2e2a19411"
     },
     {
       "path": "kibi-studio/src/remote-client.mjs",
@@ -12814,8 +12839,8 @@
     },
     {
       "path": "kibi-studio/src/server.mjs",
-      "size": 45905,
-      "sha256": "afad650326505c550294804e7036f5457d351da53729193cf690692ac1ec4ee9"
+      "size": 46816,
+      "sha256": "705e31206e0a03524309d1eb8098f5539010cb7df447712401549103f54a4c6d"
     },
     {
       "path": "kibi-studio/src/source-zip.mjs",
@@ -12839,28 +12864,28 @@
     },
     {
       "path": "kibi-studio/src/workspace.mjs",
-      "size": 7771,
-      "sha256": "ff153c88b5378cad96b224c51e33f80235d72ebfae73793444457c769d634fd9"
+      "size": 7807,
+      "sha256": "71db7d3b1e1116d727fa6a5eb26a348a4d7d1b144781715617f375676a36c09d"
     },
     {
       "path": "kibi-studio/templates/kibi-base/AGENTS.md",
-      "size": 2886,
-      "sha256": "aee5761203629ced617e3fe424ff4a8d7b86a1f23e768bd80de4970d7f581f7a"
+      "size": 3511,
+      "sha256": "77a0bdfdeb2e1478542edc485ced9dd753245e09f9f6c4a4013aa899235af368"
     },
     {
       "path": "kibi-studio/templates/kibi-base/board.json",
-      "size": 6869,
-      "sha256": "d5e3e14a40edd9dc2d33b998c0564bd4ef8c318e518501eb178ca6885884a8c0"
+      "size": 7828,
+      "sha256": "15736e7b663c5448ecc1c3ab33389f9df6462ac8b6d39ca01dee45349b8318aa"
     },
     {
       "path": "kibi-studio/templates/kibi-base/firmware/Feature.h",
-      "size": 9770,
-      "sha256": "eeeed35b257d7ec6ebc06bd96622a87d2fb3b76fee993753443e2acb06a5f31a"
+      "size": 10435,
+      "sha256": "61bc8472eec925f5bb18ced52a1bd142ddaeb8ac0983cc7f4aff5381ad53fd18"
     },
     {
       "path": "kibi-studio/templates/kibi-base/firmware/README.md",
-      "size": 5327,
-      "sha256": "f7720b479b55a82c86b29a5989732392b9a906615186f0c479618962c91d1823"
+      "size": 6045,
+      "sha256": "97655a62f70d32c04c6760465c3a07f3bdec0926fee6527e17b531342548485f"
     },
     {
       "path": "kibi-studio/templates/kibi-base/firmware/ai.h",
@@ -12908,6 +12933,11 @@
       "sha256": "8dcfa10140af7457a8b0b788b2be162ee4f1e77f1d97b957e622d2f5976f7165"
     },
     {
+      "path": "kibi-studio/templates/kibi-base/firmware/battery_scale.h",
+      "size": 677,
+      "sha256": "6de604e9dd8130c3be550c206601dd5393b459f4f9433571657fadaa35413d73"
+    },
+    {
       "path": "kibi-studio/templates/kibi-base/firmware/calories.h",
       "size": 5423,
       "sha256": "606f5ac3226f6c03faf5a962bd84c3661c904653b516c219c79365a93d1a8658"
@@ -12934,8 +12964,8 @@
     },
     {
       "path": "kibi-studio/templates/kibi-base/firmware/config.h",
-      "size": 1667,
-      "sha256": "f38ea5e641ee3bc459690fa4fe9545ebf3e8a6d35faf6cf62bb6da99c6f47895"
+      "size": 2128,
+      "sha256": "39ac1c1e2ac50253b9113d89734dde9a527c8ee3b22d6321a1391f579db06acf"
     },
     {
       "path": "kibi-studio/templates/kibi-base/firmware/daily_weather.h",
@@ -12964,8 +12994,13 @@
     },
     {
       "path": "kibi-studio/templates/kibi-base/firmware/display_touch.h",
-      "size": 25632,
-      "sha256": "02d824e03d4ff8faf2e742b53d7abf45c995ee5d8bf9bba710c12d4728acd67a"
+      "size": 25722,
+      "sha256": "591fe66ac8bc92b065402a58b4da7a29ec347bf72e77154c12c5e596a8df2985"
+    },
+    {
+      "path": "kibi-studio/templates/kibi-base/firmware/display_touch_v32.h",
+      "size": 21579,
+      "sha256": "236500179f4f37ffadbbbf8250be36f540f4cb7a0a85083e3c57d03437e635f7"
     },
     {
       "path": "kibi-studio/templates/kibi-base/firmware/embedded_assets.h",
@@ -13041,6 +13076,11 @@
       "path": "kibi-studio/templates/kibi-base/firmware/notifications.h",
       "size": 6871,
       "sha256": "e04d4a0f27c8dfaa3ba3f2ab28a89667964509f162702a2b17b044940892dcc2"
+    },
+    {
+      "path": "kibi-studio/templates/kibi-base/firmware/ostb_3st.h",
+      "size": 5074,
+      "sha256": "725718cf46a2eb64bc661ce2bb3609182d8d6a233b63f345eed2b7ffdfe209db"
     },
     {
       "path": "kibi-studio/templates/kibi-base/firmware/power.h",
@@ -13124,8 +13164,8 @@
     },
     {
       "path": "kibi-studio/templates/kibi-base/firmware/state_info.h",
-      "size": 8992,
-      "sha256": "30f0a5b3577071361ae2fc065ea7009b99a9b9ca988c610d02dab534920a23b0"
+      "size": 9164,
+      "sha256": "84bd84150de199ae8915065150b9d30029b2fc1aac9892344f778bb813dad828"
     },
     {
       "path": "kibi-studio/templates/kibi-base/firmware/tls_diagnostics.h",
@@ -13174,8 +13214,8 @@
     },
     {
       "path": "kibi-studio/templates/kibi-base/manifest.json",
-      "size": 10587,
-      "sha256": "69f10abefdd8d85f1bff52eeb278c0170fdd6d2938a5bb969c33b36e9d7796a4"
+      "size": 11061,
+      "sha256": "6be1367ddc1b7bee2eaad3ad9461ca256c3b83a96c7668fe2c43aadd3ee5a781"
     },
     {
       "path": "kibi-studio/templates/kibi-base/project.json",
@@ -13184,8 +13224,8 @@
     },
     {
       "path": "kibi-studio/web/app.js",
-      "size": 62557,
-      "sha256": "d6f4ac80fd3112e2c38d75435b826f480bb5df36c7ffd1651bf9e4357fa8d437"
+      "size": 63457,
+      "sha256": "f0d782ebe264f7095cace0e8d8261ac4fba95cd40440d1b8b67769655a22bd88"
     },
     {
       "path": "kibi-studio/web/assets/SourceSans3-OFL.txt",
@@ -13204,13 +13244,13 @@
     },
     {
       "path": "kibi-studio/web/index.html",
-      "size": 19244,
-      "sha256": "303d29ccf5a8aac2ac149bad4dafe6931547fd455646da763c90128fb57b331f"
+      "size": 19371,
+      "sha256": "11d6ec7917c9bdf41d7b4c1405771a45c37fdf5f767dc05678d41edf072bbad1"
     },
     {
       "path": "kibi-studio/web/local-install-source.js",
-      "size": 5902,
-      "sha256": "1a86c380f743262a406df1e226403828bdd6840278e22fbc0803db1663c96fc0"
+      "size": 6391,
+      "sha256": "924a3d6748e4aa7b1045c19ece55de0357dcecce081c7c4d89226088b2ec717c"
     },
     {
       "path": "kibi-studio/web/luxe.css",
@@ -13249,13 +13289,13 @@
     },
     {
       "path": "kibi-studio/web/settings.css",
-      "size": 8992,
-      "sha256": "ee776436afa8f154201ede412917c9b0d368f1c4773dad38828f803a2294a6ce"
+      "size": 9808,
+      "sha256": "587583006042ca8b6fe92f9dfe3da032ea98ac9c4e3eafe668bfab527c7f5b96"
     },
     {
       "path": "kibi-studio/web/settings.js",
-      "size": 19191,
-      "sha256": "d10e7bb8d9ba2c60be175b670b3c9a62d1977cb3e9a41d8af5e6976c75962d7c"
+      "size": 21206,
+      "sha256": "b91abc5692d7aae1d14f12888eee2377653a2b22db39a8db64fe3590397fad8a"
     },
     {
       "path": "kibi-studio/web/studio-account.css",
@@ -13289,13 +13329,13 @@
     },
     {
       "path": "kibi-studio/web/vendor/flasher.js",
-      "size": 13461,
-      "sha256": "11aee27712eca4b44765531da2c25c561feea5bc9ad19a19004c754f0d3b40eb"
+      "size": 13676,
+      "sha256": "783bd069da5e467a22dc59f78a01ba76b502265b07e3b635b39d23ac0daf3a7b"
     },
     {
       "path": "kibi-studio/web/vendor/kibi-flasher.js",
-      "size": 374312,
-      "sha256": "ee8431564a400528ac1c82e6c77445b8e69f3bd0074a0f24d18d03e057573d5d"
+      "size": 374527,
+      "sha256": "b87df4d3ac2d9d6b1ee3e51af997353f32c8bd5b14c69a722a6324ce561ecd15"
     },
     {
       "path": "kibi-studio/web/vendor/pako-LICENSE.txt",
@@ -13304,8 +13344,8 @@
     },
     {
       "path": "kibi-studio/web/vendor/provenance.json",
-      "size": 964,
-      "sha256": "65c86c2fd43830283b95f6e4103a5561fb6dbb3c01b3f914c14f94c9f4ff4aac"
+      "size": 967,
+      "sha256": "15ecb617754b11215b967d81eb533cb16cd7ca5f88cc132fb640661da2c0e028"
     },
     {
       "path": "kibi-studio/Запустить Киби Studio.command",
