@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "release": "studio-full-2026-12-25-boards-r1",
+  "release": "studio-full-2026-12-25-audio-r1",
   "archive": "kibi-studio-local.zip",
-  "sha256": "58669c37958889f650aba007279e23de4904830f560c8ecc4927c24cbe718203",
-  "bytes": 21457809,
-  "expandedBytes": 76141980,
-  "fileCount": 2668,
+  "sha256": "0a5425fd8c74efff07bca1f392f327d03acc60e8a27a8b2cb8af87232ce5068c",
+  "bytes": 23116855,
+  "expandedBytes": 80641530,
+  "fileCount": 2684,
   "root": "kibi-studio",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "platform": "darwin",
   "fullStudio": true,
-  "manifestSha256": "7b76f35a6016248495124f87d9004a94950edca0832ab14764f35c928296bf10",
-  "sourceCommit": "6878da704a71e8c2d9a538d39401e01dfa97464e",
+  "manifestSha256": "1c3368ceb410e350d8cb09f688e65784fe29aa21e308057d9eb5d592651857a9",
+  "sourceCommit": "e076ec460e75641424b16d6ae3e30e109fd27abc",
   "bootstrapShellSha256": "559f5092fddfa215c4525b7c12ebffa4fe6321be4ff7b22ef23ffb3557ea027c",
   "bootstrapNodeSha256": "adfc7eb70bdea022b70b95c8e733e29e51e6dc423e4c0fe3069bf8eb834615f7",
   "bootstrapSha256": "e58a2be4863478ba4c7f484df679681d81bbd793309d8161051f8c7f2b675d3d",
   "runtimeLockSha256": "4c0b17d6b96653916c50b564936166a8d634260da8c404410952ccce57b7c634",
-  "baseRelease": "studio-full-2026-11-28-app4-r1",
-  "basePublicationCommit": "6878da704a71e8c2d9a538d39401e01dfa97464e",
-  "baseArchiveSha256": "91a79b64e32374cafceb7cb5f57bc3af33681ded0bbef807ea28c56a37bc703e",
-  "baseManifestSha256": "2011310b679b90d7c00535c6b7b376309b30720208ac6ea8db6f7b248f50c4a6",
+  "baseRelease": "studio-full-2026-12-25-boards-r1",
+  "basePublicationCommit": "e076ec460e75641424b16d6ae3e30e109fd27abc",
+  "baseArchiveSha256": "58669c37958889f650aba007279e23de4904830f560c8ecc4927c24cbe718203",
+  "baseManifestSha256": "7b76f35a6016248495124f87d9004a94950edca0832ab14764f35c928296bf10",
   "published": true,
   "candidate": false,
   "requiresNewGitCommit": true,
@@ -38,7 +38,10 @@
       "build": [
         "local"
       ],
-      "audio": false
+      "audio": true,
+      "audioSelection": "auto",
+      "voiceButton": 1,
+      "xiaozhi": "personal-https-server"
     }
   }
 }

@@ -111,14 +111,26 @@
     },
     "sdk": {
       "variants": [
-        "basic"
+        "basic",
+        "speaker"
       ],
-      "audio": false,
-      "xiaozhi": false,
+      "audio": true,
+      "xiaozhi": true,
       "automaticLightSleep": false,
       "batteryRawRange": [
         1890,
         2220
+      ],
+      "audioSelection": "auto",
+      "audioProfiles": [
+        "ES8311+ES7210",
+        "ES8311",
+        "I2S"
+      ],
+      "xiaozhiRequires": [
+        "speaker",
+        "wifi",
+        "Kibi Server"
       ]
     }
   }
